@@ -8,10 +8,23 @@
     <ApplicationIcon>Syringe.ico</ApplicationIcon>
     <Platforms>AnyCPU;x64;x86</Platforms>
     <SupportedOSPlatformVersion>10.0.17763.0</SupportedOSPlatformVersion>
+    <Title>Library Loader</Title>
+    <Copyright>ItsBrank</Copyright>
+    <PackageProjectUrl>https://github.com/ItsBrank/LibraryLoader</PackageProjectUrl>
+    <PackageIcon>Syringe.png</PackageIcon>
+    <RepositoryUrl>https://github.com/ItsBrank/LibraryLoader</RepositoryUrl>
+    <Description>A simple and easy to use DLL injector that uses LoadLibraryW.</Description>
   </PropertyGroup>
 
   <ItemGroup>
     <Content Include="Syringe.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\Projects\Icons\Library Loader\Syringe.png">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
   </ItemGroup>
 
   <ItemGroup>
