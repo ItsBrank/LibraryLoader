@@ -1,5 +1,5 @@
-# ItsBrank's Library Loader v1.6
-### .NET 10.0 Windows
+# ItsBrank's Library Loader v1.7
+### .NET 11.0 Windows
 
 A simple and easy to use DLL injector that uses LoadLibraryW.
 

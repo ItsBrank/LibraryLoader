@@ -110,9 +110,9 @@ namespace LibraryLoader.Framework
             {
                 if (bForceCheck)
                 {
-                    List<ProcessModule> moudles = FProcess.GetModules(process);
+                    List<ProcessModule> modules = FProcess.GetModules(process);
 
-                    foreach (ProcessModule module in moudles)
+                    foreach (ProcessModule module in modules)
                     {
                         if (module.FileName.Contains(keyword))
                         {

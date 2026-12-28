@@ -6,10 +6,14 @@ namespace LibraryLoader.Framework
     {
         private static readonly bool m_x64Bit = true;
         private static readonly string m_title = "ItsBrank's Library Loader";
-        private static readonly string m_version = "1.6";
+        private static readonly string m_version = "1.7";
+        private static readonly string m_repo = "https://codeberg.org/ItsBrank/LibraryLoader";
+        private static readonly string m_icons = "https://github.com/Remix-Design/RemixIcon";
 
         public static bool Is64Bit() { return m_x64Bit; }
         public static string GetTitle() { return (m_title + (Is64Bit() ? " (x64)" : " (x86)")); }
         public static string GetVersion() { return m_version; }
+        public static string GetRepo() { return m_repo; }
+        public static string GetIcons() { return m_icons; }
     }
 }
